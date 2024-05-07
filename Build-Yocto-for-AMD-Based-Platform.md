@@ -54,7 +54,7 @@ kirkstone branch
 ```sh
 $ repo init -u https://github.com/ADLINK/adlink-manifest -b amd-yocto-kirkstone -m adlink-x86-amd.xml
 $ repo sync
-$ CONF=adlink MACHINE=V3000  source adlink-intel-setup-release.sh -b <build-dir>
+$ CONF=adlink MACHINE=V3000  source adlink-amd-setup-release.sh -b <build-dir>
 ```
 
 2.3 Build the image

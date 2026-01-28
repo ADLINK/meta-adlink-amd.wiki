@@ -27,6 +27,7 @@ $ mkdir ~/bin (this step may not be needed if the bin folder already exists)
 $ curl https://storage.googleapis.com/git-repo-downloads/repo > ~/bin/repo
 $ chmod a+x ~/bin/repo
 $ export PATH=${PATH}:~/bin
+$ export LC_ALL="en_US.UTF-8"
 ```
 
 1.4 Before star to build the source, please make sure that git is set up properly with the commands below
@@ -56,7 +57,13 @@ $ repo init -u https://github.com/ADLINK/adlink-manifest -b amd-yocto-kirkstone 
 $ repo sync
 $ CONF=adlink MACHINE=V3000  source adlink-amd-setup-release.sh -b <build-dir>
 ```
+scarthgap branch
 
+```sh
+$ repo init -u https://github.com/ADLINK/adlink-manifest -b amd-yocto-scarthgap -m adlink-x86-amd.xml
+$ repo sync
+$ CONF=adlink MACHINE=V3000  source adlink-amd-setup-release.sh -b <build-dir>
+```
 2.3 Build the image
 
 ```sh

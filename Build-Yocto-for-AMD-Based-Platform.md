@@ -40,7 +40,7 @@ $ git config --list
 
 ## 2. Fetch the source from the git location as below
 
-2.1 Create a working directory. we're creating "intel-yocto-bsp".
+2.1 Create a working directory. we're creating "amd-yocto-bsp".
 
 ```sh
 $ mkdir amd-yocto-bsp 
